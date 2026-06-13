@@ -1,0 +1,7 @@
+{
+  "watch": ["controllers", "models", "routes", "middleware", "services", "utils", "config"],
+  "ignore": ["uploads/**", "node_modules/**"],
+  "ext": "js",
+  "delay": 2000,
+  "signal": "SIGTERM"
+}
